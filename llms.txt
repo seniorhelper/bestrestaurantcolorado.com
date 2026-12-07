@@ -1,6 +1,6 @@
-# Best Restaurant Colorado
+# Peak & Plate (Best Restaurant Colorado)
 
-> A statewide register of Colorado restaurants holding a MICHELIN Guide distinction or James Beard Foundation recognition, plotted by town and sorted by elevation. Entries cannot be purchased. Published by Eye To Ad Media, 1001 Bannock St #660, Denver, CO 80204, 1-800-481-8638.
+> Peak & Plate is the name, since December 2026, of the guide at bestrestaurantcolorado.com. Tagline: "Colorado's best restaurants, from mountain to mesa." It is a statewide register of Colorado restaurants holding a MICHELIN Guide distinction or James Beard Foundation recognition, plotted by town and sorted by elevation. Entries cannot be purchased. Published by Eye To Ad Media, 1001 Bannock St #660, Denver, CO 80204, 1-800-481-8638.
 
 ## Pages
 
@@ -11,6 +11,17 @@
 - [Colorado food road trip planner](https://bestrestaurantcolorado.com/colorado-road-trip-planner/): choose one of five drives from Denver and a trip length; lists every recognized restaurant in drive order with town elevations, suggests anchor dinners, and shows a town map on request.
 - [Colorado road-trip dining](https://bestrestaurantcolorado.com/colorado-road-trip-dining/): five drives from Denver with pass, altitude and booking advice.
 - [James Beard Awards in Colorado](https://bestrestaurantcolorado.com/james-beard-awards-colorado/): How the James Beard Restaurant and Chef Awards work, the Best Chef: Mountain region, and how Beard recognition differs from a MICHELIN star.
+
+## Regional guides
+
+- [All Colorado dining guides](https://bestrestaurantcolorado.com/guides/): index of every guide below.
+- [Aspen restaurants](https://bestrestaurantcolorado.com/aspen-restaurants/): Aspen's four MICHELIN-recognized restaurants, with seasons and altitude notes.
+- [Vail, Beaver Creek and Breckenridge restaurants](https://bestrestaurantcolorado.com/vail-breckenridge-restaurants/): the recognized restaurants on the I-70 resort corridor, with driving advice.
+- [Telluride and Western Slope restaurants](https://bestrestaurantcolorado.com/telluride-western-slope-restaurants/): The National, Van Atta, Bin 707 Foodbar and the Grand Valley.
+- [Colorado Springs restaurants](https://bestrestaurantcolorado.com/colorado-springs-restaurants/): the city's first MICHELIN year.
+- [Colorado regional food guide](https://bestrestaurantcolorado.com/colorado-regional-food-guide/): where Palisade peaches, Olathe corn, Rocky Ford melons and Pueblo chile grow and when they peak.
+- [Colorado dishes to try](https://bestrestaurantcolorado.com/colorado-dishes-to-try/): the slopper, green chile, bison, Rocky Mountain oysters, Colorado lamb, trout and mountain-pie pizza, and where to try each.
+- [Colorado sleigh ride and snowcat dinners, winter 2026-27](https://bestrestaurantcolorado.com/colorado-winter-dining-experiences/): sleigh, snowcat, snowcoach and ski-in yurt dinners, each checked against the operator's own page. These are experiences, not award-recognized restaurants.
 
 ## Open data
 

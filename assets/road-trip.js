@@ -51,9 +51,9 @@ function loadMap(){
  js.onload=function(){box.innerHTML="";var L=window.L,map=L.map(box,{scrollWheelZoom:false}).setView([39.0,-105.6],7);
   L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png",{maxZoom:12,attribution:'&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors'}).addTo(map);
   var marks={};Object.keys(D.towns).forEach(function(t){var v=D.towns[t],list=rest(t);
-   var m=L.circleMarker([v.lat,v.lng],{radius:Math.min(6+list.length*0.6,22),color:"#16191D",weight:1.5,fillColor:"#9A8FE0",fillOpacity:.8,keyboard:true}).addTo(map);
+   var m=L.circleMarker([v.lat,v.lng],{radius:Math.min(6+list.length*0.6,22),color:"#1F3A2E",weight:1.5,fillColor:"#E0A43A",fillOpacity:.8,keyboard:true}).addTo(map);
    m.bindPopup('<strong>'+esc(t)+'</strong> ('+v.elev_ft.toLocaleString("en-US")+' ft, town location)<br>'+list.slice(0,12).map(function(r){return esc(r.name)+' · '+LBL[r.tier]}).join("<br>")+(list.length>12?'<br>and '+(list.length-12)+' more in the register':''));marks[t]=m});
-  window.__rtMap={highlight:function(ts){Object.keys(marks).forEach(function(t){marks[t].setStyle({fillColor:ts.indexOf(t)>-1?"#B8622F":"#9A8FE0"})})}};
+  window.__rtMap={highlight:function(ts){Object.keys(marks).forEach(function(t){marks[t].setStyle({fillColor:ts.indexOf(t)>-1?"#B3361F":"#E0A43A"})})}};
   render();btn.textContent="Map loaded";};
  js.onerror=function(){box.innerHTML='<p class="rt-mapmsg">The map could not load (OpenStreetMap or the map library is unreachable). The stop list above has the same towns and restaurants.</p>';btn.disabled=false;btn.textContent="Try again"};
  document.head.appendChild(js)}

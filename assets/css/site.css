@@ -432,3 +432,13 @@ footer .fbase a{color:var(--gold);text-decoration:underline}
 .wrap.prose>.tablewrap,.wrap.prose>.mgrid,.wrap.prose>.guidegrid,.wrap.prose>.rt,.wrap.prose>.rt-map,.wrap.prose>.cols2,.wrap.prose>.cols3{max-width:none}
 @media(max-width:600px){.util{display:none}}
 .picklist>li::before{font-family:var(--ui);font-weight:800;font-size:1.5rem;top:24px;letter-spacing:-.02em;font-variant-numeric:lining-nums}
+
+/* v6 (2026-12-20): homepage "top picks by region" quick-answer list */
+.toppicks{margin-top:22px;border:1px solid var(--rule);border-radius:var(--radius);background:var(--paper);padding:16px 18px}
+.toppicks .tp-h{font-family:var(--ui);font-size:.74rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--chile-ink);margin:0 0 8px}
+.toppicks ul{list-style:none;margin:0;padding:0}
+.toppicks li{padding:6px 0;border-top:1px solid var(--rule-soft);line-height:1.4}
+.toppicks li:first-child{border-top:0}
+.toppicks li b{font-family:var(--ui);font-size:.8rem;font-weight:700;color:var(--pine);display:inline-block;min-width:9.5em}
+.toppicks li a{font-weight:600}
+@media (max-width:600px){.toppicks li b{display:block;min-width:0}}

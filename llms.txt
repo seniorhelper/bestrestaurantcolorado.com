@@ -4,7 +4,7 @@
 
 ## Pages
 
-- [Best Restaurants in Colorado](https://bestrestaurantcolorado.com/): The statewide award register, filterable by region, award tier, elevation and town, plus notes on cooking at altitude.
+- [Best Restaurants in Colorado](https://bestrestaurantcolorado.com/): Top picks by region and the statewide award register (every recognized restaurant outside the city of Denver, plus Denver's starred restaurants), filterable by region, award tier, elevation and town.
 - [MICHELIN Star Restaurants in Colorado](https://bestrestaurantcolorado.com/michelin-star-restaurants-colorado/): Every MICHELIN star, Green Star, Bib Gourmand and Recommended listing in Colorado, and the guide's statewide expansion.
 - [Colorado Mountain Town Restaurants](https://bestrestaurantcolorado.com/colorado-mountain-town-restaurants/): Award-recognized restaurants in Colorado's mountain towns.
 - [Best Restaurants on the Front Range Beyond Denver](https://bestrestaurantcolorado.com/best-restaurants-front-range/): Award-recognized restaurants in Boulder and the Front Range outside Denver.
@@ -18,7 +18,8 @@
 - [Aspen restaurants](https://bestrestaurantcolorado.com/aspen-restaurants/): Aspen's four MICHELIN-recognized restaurants, with seasons and altitude notes.
 - [Vail, Beaver Creek and Breckenridge restaurants](https://bestrestaurantcolorado.com/vail-breckenridge-restaurants/): the recognized restaurants on the I-70 resort corridor, with driving advice.
 - [Telluride and Western Slope restaurants](https://bestrestaurantcolorado.com/telluride-western-slope-restaurants/): The National, Van Atta, Bin 707 Foodbar and the Grand Valley.
-- [Colorado Springs restaurants](https://bestrestaurantcolorado.com/colorado-springs-restaurants/): the city's first MICHELIN year.
+- [Boulder restaurants](https://bestrestaurantcolorado.com/boulder-restaurants/): all 11 Boulder restaurants in the 2026 MICHELIN Guide, by neighborhood and occasion, with booking notes.
+- [Colorado Springs restaurants](https://bestrestaurantcolorado.com/colorado-springs-restaurants/): the city's two 2026 MICHELIN picks compared, plus food trips around the Springs.
 - [Colorado regional food guide](https://bestrestaurantcolorado.com/colorado-regional-food-guide/): where Palisade peaches, Olathe corn, Rocky Ford melons and Pueblo chile grow and when they peak.
 - [Colorado dishes to try](https://bestrestaurantcolorado.com/colorado-dishes-to-try/): the slopper, green chile, bison, Rocky Mountain oysters, Colorado lamb, trout and mountain-pie pizza, and where to try each.
 - [Colorado sleigh ride and snowcat dinners, winter 2026-27](https://bestrestaurantcolorado.com/colorado-winter-dining-experiences/): sleigh, snowcat, snowcoach and ski-in yurt dinners, each checked against the operator's own page. These are experiences, not award-recognized restaurants.

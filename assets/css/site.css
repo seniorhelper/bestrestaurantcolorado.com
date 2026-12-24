@@ -442,3 +442,6 @@ footer .fbase a{color:var(--gold);text-decoration:underline}
 .toppicks li b{font-family:var(--ui);font-size:.8rem;font-weight:700;color:var(--pine);display:inline-block;min-width:9.5em}
 .toppicks li a{font-weight:600}
 @media (max-width:600px){.toppicks li b{display:block;min-width:0}}
+
+.band .lede{color:var(--cream)}
+.crumbs a{text-decoration:underline}

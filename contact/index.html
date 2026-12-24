@@ -38,6 +38,10 @@
 <!-- savelist v1.0.0 -->
 <link rel="stylesheet" href="/assets/savelist/savelist.min.css?v=1.0.0">
 <script defer src="/assets/savelist/savelist.min.js?v=1.0.0" data-site-name="Best Restaurant Colorado" data-mode="food" data-accent="#7a3b12"></script>
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta http-equiv="Content-Security-Policy" content="object-src 'none'; base-uri 'self'; upgrade-insecure-requests">
+<link rel="manifest" href="/site.webmanifest">
+<script src="/install.js" defer></script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -98,13 +102,13 @@
       <option>Fix a fact</option>
       <option>A listed restaurant has shut or relocated</option>
       <option>How the register works</option>
-      <option>Media enquiry</option>
+      <option>Media inquiry</option>
       <option>Other</option>
     </select></div>
   <div class="field"><label for="f_msg">Message</label><textarea id="f_msg" name="message" required></textarea></div>
   <button type="submit" class="btn">Send message</button>
   <p id="fstatus" role="status" aria-live="polite"></p>
-  <p class="formnote">Sent securely via FormSubmit. Your details are used for a reply and any resulting correction, nothing else (<a href="/privacy/">privacy policy</a>).</p>
+  <p class="formnote">Form messages go straight to our own lead server, not to a third-party form service. Your details are used for a reply and any resulting correction, nothing else (<a href="/privacy/">privacy policy</a>).</p>
 </form>
 </div>
 <h2>Prefer email?</h2>
@@ -176,6 +180,7 @@
       <span>Site by <a href="https://eyetoad.com/" rel="nofollow">Eye To Ad Media</a></span>
     </div>
   </div>
+<div class="site-util" style="padding:14px 16px;text-align:center;font-size:14px;line-height:1.6"><a style="color:inherit;text-decoration:underline;display:inline-block;padding:8px 6px" href="/accessibility/">Accessibility</a></div>
 </footer>
 <script src="/assets/js/site.js" defer></script>
 <script>
@@ -192,7 +197,7 @@
     for(var i=0;i<req.length;i++){var el=req[i],v=(el.value||'').trim();
       if(!v||(el.type==='email'&&!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v))){show(false,'Please fill in every required field.');el.focus();return;}}
     if(btn){btn.disabled=true;btn.textContent='Sending…';}
-    fetch('https://formsubmit.co/ajax/'+to,{method:'POST',headers:{Accept:'application/json'},body:new FormData(form)})
+    fetch('https://clients.eyetoad.com/lead/send.php',{method:'POST',headers:{Accept:'application/json'},body:new FormData(form)})
       .then(function(r){if(!r.ok) throw 0; return r.json();})
       .then(function(j){if(j&&(j.success===false||j.success==='false')) throw 0; show(true,"Thanks. Your message was sent and we will reply by email."); form.reset();})
       .catch(function(){show(false,'That did not go through. Please email us directly at '+to+'.');})
